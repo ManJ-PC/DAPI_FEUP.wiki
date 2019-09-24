@@ -24,3 +24,8 @@ lista das estatísticas descritivas , para caracterização da coleção: post n
 
 distribuição dos dados e ao longo do tempo
 600MB e trabalhar diretamente para csv sem necessidade de converter numa base de dados! frequência das notícias por dia ou por semana etc(análise de notícias e mostrar)!
+
+## Tools
+
+1. Openrefine
+2. R[software](sw)
